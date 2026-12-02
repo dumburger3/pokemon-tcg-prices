@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# data (raw prices, card text and API responses are never committed)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
